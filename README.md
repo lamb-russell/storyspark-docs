@@ -1,6 +1,6 @@
-# Story Spark documentation
+# Whisperwood documentation
 
-Public documentation site for **Story Spark**, an iPhone app that tells voice-first
+Public documentation site for **Whisperwood**, an iPhone app that tells voice-first
 interactive stories for kids aged 4–7.
 
 The site is a single static page ([index.html](index.html)) served with GitHub Pages.

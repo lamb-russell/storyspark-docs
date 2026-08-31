@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Story Spark — Voice-first interactive stories for kids</title>
-<meta name="description" content="Story Spark is an iPhone app that tells interactive, voice-first adventures for kids aged 4–7, with natural on-device narration and on-device or cloud story generation.">
+<title>Whisperwood — Voice-first interactive stories for kids</title>
+<meta name="description" content="Whisperwood is an iPhone app that tells interactive, voice-first adventures for kids aged 4–7, with natural on-device narration and on-device or cloud story generation.">
 <style>
   :root {
     --bg: #fffdf8;
@@ -99,7 +99,7 @@
 </head>
 <body>
 <header>
-  <svg viewBox="0 0 200 170" width="160" role="img" aria-label="Story Spark: an open storybook with a magic spark" style="display:block;margin:0 auto;">
+  <svg viewBox="0 0 200 170" width="160" role="img" aria-label="Whisperwood: an open storybook with a magic spark" style="display:block;margin:0 auto;">
     <path d="M100 112 C 91 98, 113 90, 104 72" fill="none" stroke="#f5b23d" stroke-width="5" stroke-linecap="round"/>
     <path d="M104 22 Q 107.8 42.2 128 46 Q 107.8 49.8 104 70 Q 100.2 49.8 80 46 Q 100.2 42.2 104 22 Z" fill="#f5b23d"/>
     <path d="M63 51 Q 64.8 60.2 74 62 Q 64.8 63.8 63 73 Q 61.2 63.8 52 62 Q 61.2 60.2 63 51 Z" fill="#f0913f"/>
@@ -109,21 +109,21 @@
     <path d="M100 150 C 128 138, 156 140, 170 147 L 170 112 C 156 105, 128 103, 100 115 Z" fill="#fff7ec"/>
     <path d="M42 124 C 58 118, 78 117, 92 122 M42 133 C 58 127, 78 126, 92 131 M108 122 C 122 117, 142 118, 158 124 M108 131 C 122 126, 142 127, 158 133" fill="none" stroke="#e8cdb0" stroke-width="3" stroke-linecap="round"/>
   </svg>
-  <h1>Story Spark</h1>
+  <h1>Whisperwood</h1>
   <p class="tagline">Voice-first interactive adventures for kids aged 4–7, told out loud on your iPhone.</p>
 </header>
 
 <main>
 
-<h2>What is Story Spark?</h2>
+<h2>What is Whisperwood?</h2>
 <p>
-Story Spark is an iPhone storytelling app. A warm, natural narrator voice tells a short adventure
+Whisperwood is an iPhone storytelling app. A warm, natural narrator voice tells a short adventure
 starring a hero your child chooses, and your child steers the story by <strong>talking back</strong> —
 no reading or typing required. Each story runs a classic arc (opening, rising action, a twist, a climax,
 and a cozy wrap-up), and every answer your child gives shapes what happens next.
 </p>
 <div class="card">
-  <strong>The narration is generated on your phone.</strong> Story Spark uses the open-source
+  <strong>The narration is generated on your phone.</strong> Whisperwood uses the open-source
   <a href="https://github.com/hexgrad/kokoro">Kokoro</a> neural text-to-speech model running locally
   via <a href="https://github.com/mlalma/kokoro-ios">kokoro-ios</a> and Apple's MLX framework —
   far more natural than the built-in iOS voices, and the audio never leaves the device.
@@ -148,17 +148,17 @@ in the settings sheet.
 </p>
 
 <h2>Choosing a story model</h2>
-<p>Story Spark can generate stories two ways. Pick in the gear menu under <em>Story model</em>.</p>
+<p>Whisperwood can generate stories two ways. Pick in the gear menu under <em>Story model</em>.</p>
 
 <h3>Option 1: On-device (Apple) — no account needed</h3>
 <p>
-On iPhones that support Apple Intelligence (iPhone 15 Pro or newer, iOS 26+), Story Spark can use
+On iPhones that support Apple Intelligence (iPhone 15 Pro or newer, iOS 26+), Whisperwood can use
 Apple's built-in on-device language model. Stories generate entirely on the phone — no API key,
 no internet, no rate limits.
 </p>
 <div class="card">
   Enable it in <strong>Settings → Apple Intelligence &amp; Siri</strong> on your iPhone, then pick
-  <strong>On-device (Apple)</strong> at the top of the model list in Story Spark.
+  <strong>On-device (Apple)</strong> at the top of the model list in Whisperwood.
   Note: Apple's model has strict built-in content filters. If the narrator says it "cannot tell this
   one," try a gentler hero or setting — or switch to a Gemini model, which handles imaginative
   kid-story material more flexibly.
@@ -172,7 +172,7 @@ Google's Gemini models write more inventive prose. You'll need a free API key:
   <li>Visit <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a> and sign in
       with a Google account.</li>
   <li>Click <strong>Create API key</strong> and copy it.</li>
-  <li>In Story Spark, open the gear menu, paste the key under <strong>Gemini API key</strong>, and tap
+  <li>In Whisperwood, open the gear menu, paste the key under <strong>Gemini API key</strong>, and tap
       <strong>Save to Keychain</strong>. The key is stored only in your device's Keychain.</li>
   <li>Pick a model under <strong>Story model</strong>. The list is fetched live from Google, so it
       always shows what your key can use. <code>gemini-flash-latest</code> is a great default;
@@ -229,19 +229,19 @@ normal family use. Live quotas for your key are shown at
   <tr><td>Gemini API key</td><td>Stored only in the iOS Keychain on your device.</td></tr>
   <tr><td>Saved heroes &amp; stories</td><td>Stored locally on the phone. Stories are only shared if you tap Share.</td></tr>
 </table>
-<p>Story Spark has no accounts, no analytics, and no ads.
+<p>Whisperwood has no accounts, no analytics, and no ads.
 Full details are in the <a href="privacy.html">privacy policy</a>.</p>
 
 <h2>Requirements</h2>
 <table>
   <tr><th>Feature</th><th>Requires</th></tr>
-  <tr><td>Story Spark app</td><td>iPhone with iOS 26 or later</td></tr>
+  <tr><td>Whisperwood app</td><td>iPhone with iOS 26 or later</td></tr>
   <tr><td>On-device story model</td><td>iPhone 15 Pro or newer with Apple Intelligence enabled</td></tr>
   <tr><td>Gemini story models</td><td>Any supported iPhone, a free Google API key, and internet</td></tr>
 </table>
 
 <footer>
-  Story Spark is in active development.<br>
+  Whisperwood is in active development.<br>
   Narration by <a href="https://github.com/hexgrad/kokoro">Kokoro TTS</a> ·
   Built with <a href="https://github.com/ml-explore/mlx-swift">MLX Swift</a>
 </footer>
