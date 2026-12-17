@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Whisperwood — Voice-first interactive stories for kids</title>
-<meta name="description" content="Whisperwood is an iPhone app that tells interactive, voice-first adventures for kids aged 4–7, with natural on-device narration and on-device or cloud story generation.">
+<title>Whisperwood — Voice-first interactive bedtime stories</title>
+<meta name="description" content="Whisperwood is an iPhone app for family story time: interactive, voice-first adventures you steer by talking, with natural on-device narration and on-device or cloud story generation.">
 <style>
   :root {
     --bg: #fffdf8;
@@ -110,7 +110,7 @@
     <path d="M42 124 C 58 118, 78 117, 92 122 M42 133 C 58 127, 78 126, 92 131 M108 122 C 122 117, 142 118, 158 124 M108 131 C 122 126, 142 127, 158 133" fill="none" stroke="#e8cdb0" stroke-width="3" stroke-linecap="round"/>
   </svg>
   <h1>Whisperwood</h1>
-  <p class="tagline">Voice-first interactive adventures for kids aged 4–7, told out loud on your iPhone.</p>
+  <p class="tagline">Voice-first interactive adventures for family story time, told out loud on your iPhone.</p>
 </header>
 
 <main>
@@ -118,9 +118,9 @@
 <h2>What is Whisperwood?</h2>
 <p>
 Whisperwood is an iPhone storytelling app. A warm, natural narrator voice tells a short adventure
-starring a hero your child chooses, and your child steers the story by <strong>talking back</strong> —
+starring a hero you choose together, and you steer the story by <strong>talking back</strong> —
 no reading or typing required. Each story runs a classic arc (opening, rising action, a twist, a climax,
-and a cozy wrap-up), and every answer your child gives shapes what happens next.
+and a cozy wrap-up), and every spoken answer shapes what happens next.
 </p>
 <div class="card">
   <strong>The narration is generated on your phone.</strong> Whisperwood uses the open-source
@@ -128,7 +128,8 @@ and a cozy wrap-up), and every answer your child gives shapes what happens next.
   via <a href="https://github.com/mlalma/kokoro-ios">kokoro-ios</a> and Apple's MLX framework —
   far more natural than the built-in iOS voices, and the audio never leaves the device.
   With the on-device Apple story model, the story text stays on the phone too; if you opt into a
-  Google Gemini model, story text (but never audio) is sent to Google's API to generate each scene —
+  Google Gemini model, the app first tells you what is sent and asks your permission, and then story
+  text (but never audio) is sent to Google's API to generate each scene —
   see the <a href="#privacy-details">privacy table</a> below.
 </div>
 
@@ -138,7 +139,7 @@ and a cozy wrap-up), and every answer your child gives shapes what happens next.
       character's name and role using the mic buttons in Story Setup.</li>
   <li><strong>Tap Start Story</strong> and listen. The narrator reads each scene aloud.</li>
   <li><strong>When the narrator asks what happens next, tap the big button and talk!</strong>
-      Your child's answer becomes part of the story.</li>
+      The spoken answer becomes part of the story.</li>
 </ol>
 <p>
 Favorite heroes are saved automatically, so recurring characters can come back for
@@ -161,7 +162,7 @@ no internet, no rate limits.
   <strong>On-device (Apple)</strong> at the top of the model list in Whisperwood.
   Note: Apple's model has strict built-in content filters. If the narrator says it "cannot tell this
   one," try a gentler hero or setting — or switch to a Gemini model, which handles imaginative
-  kid-story material more flexibly.
+  story material more flexibly.
 </div>
 
 <h3 id="gemini">Option 2: Google Gemini — richer stories, needs a free API key</h3>
@@ -202,7 +203,7 @@ normal family use. Live quotas for your key are shown at
 <details>
   <summary>"The storyteller cannot tell this one"</summary>
   <p>Apple's on-device model declined the scene due to its built-in safety filters, which can be
-  overly cautious with spooky or action-y kid themes. Adjust the hero or setting, or switch to a
+  overly cautious with spooky or action-y themes. Adjust the hero or setting, or switch to a
   Gemini model in the gear menu.</p>
 </details>
 
@@ -215,7 +216,8 @@ normal family use. Live quotas for your key are shown at
 
 <details>
   <summary>Speech recognition misses words</summary>
-  <p>Recognition happens on-device via iOS. It transcribes as your child speaks — the text appears
+  <p>Recognition uses Apple's iOS speech recognition, on the device wherever the device supports it.
+  It transcribes as you speak — the text appears
   under the talk button, and the fields stay editable if a name comes out wrong. "Type instead"
   under the talk button is always available as a fallback.</p>
 </details>
@@ -224,8 +226,8 @@ normal family use. Live quotas for your key are shown at
 <table>
   <tr><th>Data</th><th>Where it goes</th></tr>
   <tr><td>Narration audio (text-to-speech)</td><td>Generated fully on-device. Never leaves the phone.</td></tr>
-  <tr><td>Your child's voice</td><td>Transcribed by iOS speech recognition. Audio is not stored by the app.</td></tr>
-  <tr><td>Story text</td><td>Stays on-device with the Apple model. With a Gemini model, story text is sent to Google's API under your own key.</td></tr>
+  <tr><td>Spoken answers</td><td>Transcribed by Apple's iOS speech recognition, on the device wherever the device supports it. Audio is not recorded or stored by the app.</td></tr>
+  <tr><td>Story text</td><td>Stays on-device with the Apple model and the downloaded model. With a Gemini model, and only after you allow it in the app, story text is sent to Google's API under your own key.</td></tr>
   <tr><td>Gemini API key</td><td>Stored only in the iOS Keychain on your device.</td></tr>
   <tr><td>Saved heroes &amp; stories</td><td>Stored locally on the phone. Stories are only shared if you tap Share.</td></tr>
 </table>
